@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+clips/
+audio/
+output/instagram_reel.mp4
+output/reel_cover.png
+.DS_Store
